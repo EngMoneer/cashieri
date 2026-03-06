@@ -1,0 +1,52 @@
+name: cashieri
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  get: ^4.7.3
+  sqflite: ^2.4.2
+  path_provider: ^2.1.5
+  url_launcher: ^6.3.2
+  intl: ^0.20.2
+  image_picker: ^1.0.7
+  printing: ^5.14.2
+  pdf: ^3.11.3
+  share_plus: ^12.0.1
+  file_picker: ^10.3.10
+  file_saver: ^0.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+# إعدادات أيقونة التطبيق يجب أن تكون هنا في الجذر الأساسي للملف
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo.png"
+#  # 🪄 السحر هنا: الأيقونات التكيفية للأندرويد
+#  adaptive_icon_background: "#FFFFFF" # لون الخلفية (وضعنا كود اللون الأبيض، يمكنك تغييره للون محلك)
+#  adaptive_icon_foreground: "assets/images/logo.png" # الشعار المقصوص
+
+flutter:
+  uses-material-design: true
+
+  # قمنا بتفعيل مسار الصور حتى تتمكن من استخدام الشعار داخل واجهات التطبيق
+  assets:
+    - assets/images/
+
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
